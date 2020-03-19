@@ -1,4 +1,4 @@
-![](https://s6.ifotos.pl/img/logopng_qawaqsx.png)
+![](https://s6.ifotos.pl/img/logopng_qawaqss.png)
 
 1. Skład grupy: Bartłomiej Lach, Szymon Siciński
 2. Temat projektu: Fabularna gra karciana z elementami eksploracji
