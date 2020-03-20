@@ -4,4 +4,3 @@
 2. Temat projektu: Fabularna gra karciana z elementami eksploracji
 3. Rodzaj aplikacji: Gra desktopowa
 4. Język programowania: C#
-5. Krótki opis funkcjonalności: (TODO około 1000 znaków)
