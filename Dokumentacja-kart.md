@@ -32,21 +32,21 @@ id = 5 value = 1
 Efekt - zadaj 7 + siła punktów obrażeń
 
 # Obrona + #
-Id = 5 value = 1
+Id = 6 value = 1
 
 Efekt - przyjęcie 7 + zręczność punktów obrony
 
 # Riposta + #
-id = 6 value =1
+id = 7 value =1
 
 Efekt - Zadaj 4 + siła punktów obrażeń i zdobądź 4 + zręczność punkty obrony
 
 # Sterydy + #
-id=7 value=1
+id=8 value=1
 
 Efekt - podniesienie aktualnej siły o 2
 
 # Eliksir zręczności + #
-id=8 value=1
+id=9 value=1
 
 Efekt - podniesienie aktualnej zręczności o 2
