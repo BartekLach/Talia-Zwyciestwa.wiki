@@ -1,17 +1,39 @@
 # Uderzenie # 
-id = 1
+id = 0
 value = 1
 
 Efekt - Zadanie 5 dmg + siła gracza
 
 # Broń się #
-id = 2
+id = 1
 value = 1
 
 Efekt - Przyjęcie 5 punktów obrony (PO) + zręczność gracza
 
 # Paruj #
-id = 3
+id = 2
 value = 2
 
 Efekt - Zadaj 4 + siła punktów obrażeń i zdobądź 4 + zręczność punkty obrony
+
+# Sterydy #
+id=3 value=2
+
+Efekt - podniesienie aktualnej siły o 2
+
+# Eliksir zręczności #
+id=4 value=2
+
+Efekt - podniesienie aktualnej zręczności o 2
+
+# Uderzenie + #
+id = 5 value = 1
+
+Efekt - zadaj 7 + siła punktów obrażeń
+
+# Obrona + #
+Id = 5 value = 1
+
+Efekt - przyjęcie 5 + zręczność punktów obrony
+
+# Riposta + #
