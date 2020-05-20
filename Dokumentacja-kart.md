@@ -41,12 +41,12 @@ id = 6 value =1
 
 Efekt - Zadaj 4 + siła punktów obrażeń i zdobądź 4 + zręczność punkty obrony
 
-# Sterydy #
+# Sterydy +#
 id=7 value=1
 
 Efekt - podniesienie aktualnej siły o 2
 
-# Eliksir zręczności #
+# Eliksir zręczności +#
 id=8 value=1
 
 Efekt - podniesienie aktualnej zręczności o 2
